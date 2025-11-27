@@ -1,0 +1,95 @@
+
+.all{
+position: relative;
+
+}
+.all .txt{
+position: absolute;
+top: 200px;
+inset-inline-start: 650px;
+border: 1px solid rgba(228, 224, 224, 0.905);
+inline-size: 600px;
+height: 500px;
+background: linear-gradient(rgba(240, 234, 234, 0.884),rgba(240, 234, 234, 0.884),rgba(240, 234, 234, 0.884),rgba(240, 234, 234, 0.884));
+border-radius: 30px;
+text-align: center;
+padding-block-start: 50px;
+
+}
+.all .pho img{
+background-repeat: no-repeat;
+background-size: cover;
+width: 100vw;
+height: 100vh;
+object-fit: cover;
+position: absolute;
+
+}
+.all .txt input{
+padding: 15px;
+border-radius: 7px;
+width: 400px;
+border: 1px solid rgb(255, 255, 255);
+
+}
+.all .txt h1{
+font-family: 'Times New Roman', Times, serif;
+
+}
+.all .txt pre{
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: rgb(73, 72, 72);
+padding-block-end: 20px;
+}
+.all .txt button{
+border: 1px solid rgb(112, 27, 27) ;
+background-color: rgb(112, 27, 27);
+border-radius: 7px;
+padding: 17px;
+width: 400px;
+color: white;
+font-weight: bold;
+font-size: 20px;
+margin-block-end: 30px;
+
+
+
+}
+.all .txt button a{
+color: white;
+text-decoration: none;
+}
+.all .txt .error a{
+color: rgb(163, 46, 46);
+text-decoration: none;
+
+}
+.po i{
+color: red;
+
+}
+.all span{
+
+color: rgb(65, 20, 20);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
